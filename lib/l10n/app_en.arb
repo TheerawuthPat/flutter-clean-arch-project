@@ -1,0 +1,11 @@
+{
+  "@@locale": "en",
+  "appTitle": "Clean App",
+  "login": "Login",
+  "home": "Home",
+  "settings": "Settings",
+  "detailFor": "Detail page for item #{id}",
+  "@detailFor": {
+    "placeholders": { "id": {} }
+  }
+}
